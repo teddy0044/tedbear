@@ -1,0 +1,714 @@
+{
+  "_meta": {
+    "schema": "Même structure que la colonne site_settings.data (id = 1) du backend Supabase de tedbearofc.com, + clés ajoutées : journal, media, seo, pressKitHighlights.",
+    "updated": "2026-12-01",
+    "sources": {
+      "site": "Données par défaut du bundle tedbearofc.com (le backend Supabase ne répond plus : NXDOMAIN le 2026-11-29)",
+      "presskit": "PRESSKIT TEDBEAR 04_11_2026.pdf (Dropbox TED BEAR BOOKINGS)",
+      "linktree": "https://linktr.ee/tedbear_ofc (liens officiels Spotify, SoundCloud, YouTube, TikTok, Bandsintown)"
+    }
+  },
+  "seo": {
+    "title": "Ted Bear — DJ & Music Producer | Afro House & Melodic",
+    "description": "Ted Bear, international DJ and electronic music producer from Bordeaux. Afro House, House, Melodic. 1M+ monthly listeners, 30M+ streams. Bookings: tedbearofc@gmail.com",
+    "url": "https://tedbearofc.com/",
+    "ogImage": "assets/img/portrait-main-1600.webp",
+    "lang": "en"
+  },
+  "artist": {
+    "name": "TED BEAR",
+    "realName": "Ted Bear",
+    "tagline": "International DJ & Electronic Music Producer",
+    "origin": "Bordeaux, France",
+    "activeYear": "2024",
+    "genres": [
+      "Afro House",
+      "House",
+      "Melodic"
+    ],
+    "label": "Independent",
+    "bio": "Ted Bear is an international electronic music artist blending Afro House, House and Melodic influences into immersive and emotional soundscapes. His artistic vision is driven by connection: capturing the crowd and transporting them into a shared journey, where discovery meets familiarity.\n\nThrough originals, personal remixes and exclusive edits, Ted Bear reintroduces songs people already know and love, transforming them into powerful moments of emotion and collective sing-alongs. Each performance is conceived as a musical voyage, balancing new sounds with melodic reminders that instantly connect the audience to the moment.\n\nWith consistency and a strong artistic identity, Ted Bear has established a catalog that resonates both on streaming platforms and on dancefloors worldwide — driven by emotion, movement and connection.",
+    "identity": "Ted Bear is an artist focused on emotion, movement and connection. His sets are designed as immersive experiences, where melodic tension, groove and vocals guide the audience through a journey that feels both intimate and powerful.\n\nRather than simply playing music, he creates moments that stay with the crowd long after the night ends.",
+    "musicIntro": "Ted Bear’s music has experienced rapid international growth, reaching over 1 million monthly listeners on Spotify in the past year and accumulating 30+ million streams across platforms in just one year. His catalog is built around numerous original tracks and high-impact remixes, widely supported and played by DJs around the world, across clubs, festivals and curated events.",
+    "stats": [
+      {
+        "label": "Monthly listeners",
+        "value": "1M+",
+        "source": "site + presskit"
+      },
+      {
+        "label": "Total streams",
+        "value": "30M+",
+        "source": "site + presskit"
+      },
+      {
+        "label": "Flights over 2026",
+        "value": "120+",
+        "source": "presskit (le site indiquait « Flights in 2025 : 30+ »)"
+      },
+      {
+        "label": "Countries",
+        "value": "10+",
+        "source": "site"
+      }
+    ],
+    "photo": "assets/img/portrait-main"
+  },
+  "releases": [
+    {
+      "id": 1,
+      "title": "MESSY",
+      "subtitle": "Lola Young — Ted Bear Remix",
+      "type": "REMIX",
+      "year": "2025",
+      "streams": "10M+",
+      "downloads": "10,000+",
+      "description": "Global remix phenomenon with 10M+ streams, 10,000+ DJ downloads, and extensive worldwide club rotation.",
+      "featured": true,
+      "visible": true,
+      "cover": "assets/img/cover-messy.webp",
+      "spotifyUrl": "https://open.spotify.com/track/2DjQNBBOFTz3js2tMbLVAc",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/track/2DjQNBBOFTz3js2tMbLVAc?utm_source=generator&theme=0",
+      "soundcloudUrl": "https://soundcloud.com/tedbearofc/messy"
+    },
+    {
+      "id": 2,
+      "title": "IN THE END",
+      "subtitle": "Ted Bear & Aden Lou",
+      "type": "ORIGINAL",
+      "year": "2025",
+      "streams": "15M+",
+      "downloads": null,
+      "description": "Original collaboration with more than 15M streams, highlighting a more emotional and melodic dimension of his sound.",
+      "featured": false,
+      "visible": true,
+      "cover": "assets/img/cover-in-the-end.webp",
+      "spotifyUrl": "https://open.spotify.com/track/6o90yNNKgLjsLRSqZa7AgD",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/track/6o90yNNKgLjsLRSqZa7AgD?utm_source=generator&theme=0",
+      "soundcloudUrl": ""
+    },
+    {
+      "id": 3,
+      "title": "KEEP ME WAITING",
+      "subtitle": "Ted Bear",
+      "type": "",
+      "year": "",
+      "streams": "",
+      "downloads": null,
+      "description": "",
+      "featured": false,
+      "visible": true,
+      "cover": "assets/img/cover-keep-me-waiting.webp",
+      "spotifyUrl": "https://open.spotify.com/track/4qKB7A9wP6RQz0qoevN9Iq",
+      "spotifyEmbedUrl": "https://open.spotify.com/embed/track/4qKB7A9wP6RQz0qoevN9Iq?utm_source=generator&theme=0",
+      "soundcloudUrl": ""
+    }
+  ],
+  "moreTracks": [
+    {
+      "title": "Wandecoal, Olamide — Kpe Paso (Ted Bear Remix)",
+      "note": "Played by Keinemusik",
+      "url": "https://soundcloud.com/tedbearofc/kpe-paso"
+    },
+    {
+      "title": "Ted Bear — Burnin",
+      "note": "",
+      "url": "https://lnk.to/Burnin_"
+    },
+    {
+      "title": "Toma Altura — LABENCH, Ted Bear",
+      "note": "",
+      "url": "https://hypeddit.com/labenchtedbear/tomaaltura"
+    },
+    {
+      "title": "HAVEN. & Kaitlin Aragon — I Run (Ted Bear & d•m korn Remix)",
+      "note": "",
+      "url": "https://on.soundcloud.com/PLx2k8DzxlXxtb016R"
+    },
+    {
+      "title": "Lauv — I Like Me Better (Ted Bear & Settow Remix)",
+      "note": "",
+      "url": "https://on.soundcloud.com/wQdTotvCgwuEcuzF6"
+    },
+    {
+      "title": "Doechii — Anxiety (Ted Bear & PIAZZA Remix)",
+      "note": "",
+      "url": "https://on.soundcloud.com/hXNrErXmbxG6AH3X8"
+    },
+    {
+      "title": "Calvin Harris & John Newman — Blame (Ted Bear Remix)",
+      "note": "",
+      "url": "https://on.soundcloud.com/JnjEywpcFL4GEj8H9"
+    },
+    {
+      "title": "AFRO HOUSE Mix — Bois de Rose by Ted Bear Vol.1",
+      "note": "YouTube",
+      "url": "https://youtu.be/gp_14ov24Bw"
+    }
+  ],
+  "support": [
+    {
+      "id": 1,
+      "name": "David Guetta",
+      "tier": 1,
+      "visible": true
+    },
+    {
+      "id": 2,
+      "name": "Keinemusik",
+      "tier": 1,
+      "visible": true
+    },
+    {
+      "id": 8,
+      "name": "Adriatique",
+      "tier": 1,
+      "visible": true
+    },
+    {
+      "id": 3,
+      "name": "Bob Sinclar",
+      "tier": 1,
+      "visible": true
+    },
+    {
+      "id": 4,
+      "name": "Levi",
+      "tier": 2,
+      "visible": true
+    },
+    {
+      "id": 5,
+      "name": "Alex Wann",
+      "tier": 2,
+      "visible": true
+    },
+    {
+      "id": 6,
+      "name": "Topic",
+      "tier": 2,
+      "visible": true
+    },
+    {
+      "id": 7,
+      "name": "Feder",
+      "tier": 2,
+      "visible": true
+    }
+  ],
+  "gigVenues": [
+    {
+      "id": 1,
+      "name": "Wanderlust",
+      "city": "Paris",
+      "country": "France",
+      "visible": true
+    },
+    {
+      "id": 2,
+      "name": "Surf Club",
+      "city": "Dubai",
+      "country": "UAE",
+      "visible": true
+    },
+    {
+      "id": 3,
+      "name": "IVY",
+      "city": "Oslo",
+      "country": "Norway",
+      "visible": true
+    },
+    {
+      "id": 4,
+      "name": "Viertel Klub",
+      "city": "Basel",
+      "country": "Switzerland",
+      "visible": true
+    },
+    {
+      "id": 5,
+      "name": "The One",
+      "city": "Warsaw",
+      "country": "Poland",
+      "visible": true
+    },
+    {
+      "id": 6,
+      "name": "Cherry Club",
+      "city": "Wrocław",
+      "country": "Poland",
+      "visible": true
+    },
+    {
+      "id": 7,
+      "name": "Le Rex",
+      "city": "Paris",
+      "country": "France",
+      "visible": true
+    },
+    {
+      "id": 8,
+      "name": "Concrete",
+      "city": "Paris",
+      "country": "France",
+      "visible": true
+    }
+  ],
+  "upcomingGigs": [
+    {
+      "id": 1,
+      "date": "2025-04-12",
+      "venue": "Wanderlust",
+      "city": "Paris",
+      "country": "France",
+      "ticketUrl": "https://shotgun.live",
+      "platform": "shotgun",
+      "visible": true
+    },
+    {
+      "id": 2,
+      "date": "2025-04-19",
+      "venue": "Surf Club",
+      "city": "Dubai",
+      "country": "UAE",
+      "ticketUrl": "https://ra.co",
+      "platform": "ra",
+      "visible": true
+    },
+    {
+      "id": 3,
+      "date": "2025-05-03",
+      "venue": "Viertel Klub",
+      "city": "Basel",
+      "country": "Switzerland",
+      "ticketUrl": "https://ra.co",
+      "platform": "ra",
+      "visible": true
+    },
+    {
+      "id": 4,
+      "date": "2025-05-17",
+      "venue": "IVY",
+      "city": "Oslo",
+      "country": "Norway",
+      "ticketUrl": "https://shotgun.live",
+      "platform": "shotgun",
+      "visible": true
+    },
+    {
+      "id": 5,
+      "date": "2025-06-07",
+      "venue": "Cherry Club",
+      "city": "Wrocław",
+      "country": "Poland",
+      "ticketUrl": "https://ra.co",
+      "platform": "ra",
+      "visible": true
+    }
+  ],
+  "liveInternational": [
+    {
+      "id": 1,
+      "venue": "Lío",
+      "city": "Ibiza",
+      "country": "Spain",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 2,
+      "venue": "Surf Club",
+      "city": "Dubai",
+      "country": "UAE",
+      "note": "Palm Jumeirah",
+      "visible": true
+    },
+    {
+      "id": 3,
+      "venue": "IVY",
+      "city": "Oslo",
+      "country": "Norway",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 4,
+      "venue": "",
+      "city": "Malta",
+      "country": "Malta",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 5,
+      "venue": "Lío",
+      "city": "Mykonos",
+      "country": "Greece",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 6,
+      "venue": "Viertel Klub",
+      "city": "Basel",
+      "country": "Switzerland",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 7,
+      "venue": "The One",
+      "city": "Warsaw",
+      "country": "Poland",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 8,
+      "venue": "Cherry Club",
+      "city": "Wrocław",
+      "country": "Poland",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 9,
+      "venue": "",
+      "city": "Corsica",
+      "country": "France",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 10,
+      "venue": "",
+      "city": "Doha",
+      "country": "Qatar",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 11,
+      "venue": "",
+      "city": "London",
+      "country": "UK",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 12,
+      "venue": "",
+      "city": "Barcelona",
+      "country": "Spain",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 13,
+      "venue": "",
+      "city": "India",
+      "country": "India",
+      "note": "Tour",
+      "visible": true
+    },
+    {
+      "id": 14,
+      "venue": "",
+      "city": "Luxembourg",
+      "country": "Luxembourg",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 15,
+      "venue": "",
+      "city": "Austria",
+      "country": "Austria",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 16,
+      "venue": "Bootshaus",
+      "city": "Germany",
+      "country": "Germany",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 17,
+      "venue": "",
+      "city": "SXM",
+      "country": "Sint Maarten",
+      "note": "",
+      "visible": true
+    }
+  ],
+  "liveFrance": [
+    {
+      "id": 1,
+      "venue": "Selected Events",
+      "city": "Saint-Tropez",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 2,
+      "venue": "Selected Events",
+      "city": "Paris",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 3,
+      "venue": "Home Base",
+      "city": "Bordeaux",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 4,
+      "venue": "Selected Events",
+      "city": "Biarritz",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 5,
+      "venue": "Selected Events",
+      "city": "Rennes",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 6,
+      "venue": "Selected Events",
+      "city": "Nantes",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 7,
+      "venue": "Selected Events",
+      "city": "Barcarès",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 8,
+      "venue": "Selected Events",
+      "city": "Tours",
+      "note": "",
+      "visible": true
+    },
+    {
+      "id": 9,
+      "venue": "Selected Events",
+      "city": "Toulouse",
+      "note": "",
+      "visible": true
+    }
+  ],
+  "contacts": {
+    "bookingContacts": [
+      {
+        "id": 1,
+        "category": "Worldwide",
+        "name": "Ted Bear",
+        "agency": "Direct Booking",
+        "email": "tedbearofc@gmail.com",
+        "phone": "+33 7 50 80 22 75",
+        "visible": true
+      }
+    ],
+    "bookingNote": "Ted Bear is available for club and festival sets, private events and brand collaborations. For availability, fees and technical requirements, get in touch directly.",
+    "demoUrl": "https://wavinbox.com/tedbear"
+  },
+  "socials": [
+    {
+      "id": 1,
+      "name": "Spotify",
+      "url": "https://open.spotify.com/artist/6EAniunkALjznZaST9bmiZ",
+      "visible": true,
+      "showOnCover": true
+    },
+    {
+      "id": 2,
+      "name": "Instagram",
+      "url": "https://www.instagram.com/tedbear_ofc/",
+      "visible": true,
+      "showOnCover": true
+    },
+    {
+      "id": 3,
+      "name": "SoundCloud",
+      "url": "https://soundcloud.com/tedbearofc",
+      "visible": true,
+      "showOnCover": true
+    },
+    {
+      "id": 4,
+      "name": "Linktree",
+      "url": "https://linktr.ee/tedbear_ofc",
+      "visible": true,
+      "showOnCover": false
+    },
+    {
+      "id": 5,
+      "name": "YouTube",
+      "url": "https://www.youtube.com/channel/UCgnwgsUv7zgayzS-Jwg56IA",
+      "visible": true,
+      "showOnCover": false
+    },
+    {
+      "id": 6,
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@tedbear_ofc",
+      "visible": true,
+      "showOnCover": false
+    },
+    {
+      "id": 7,
+      "name": "Bandsintown",
+      "url": "https://www.bandsintown.com/a/15621701",
+      "visible": true,
+      "showOnCover": false
+    },
+    {
+      "id": 8,
+      "name": "Beatport",
+      "url": "",
+      "visible": false,
+      "showOnCover": false
+    }
+  ],
+  "sectionVisibility": {
+    "Home": true,
+    "Bio": true,
+    "Music": true,
+    "Support": true,
+    "Live": true,
+    "Contact": true,
+    "About": true
+  },
+  "bandsintown": {
+    "enabled": true,
+    "artistName": "Ted Bear",
+    "url": "https://www.bandsintown.com/a/15621701"
+  },
+  "spotify": {
+    "artistId": "6EAniunkALjznZaST9bmiZ"
+  },
+  "pressKitUrl": "",
+  "legalInfo": {
+    "artistName": "Ted Bear",
+    "email": "tedbearofc@gmail.com",
+    "location": "Bordeaux, France",
+    "siret": "",
+    "website": "https://tedbearofc.com"
+  },
+  "journal": [
+    {
+      "slug": "how-to-build-a-dj-set",
+      "title": "How to Build a DJ Set: Warm-Up, Peak Time and Close",
+      "excerpt": "A set is an energy arc, not a playlist. How to plan the warm-up, the climb, peak time and the close — and how to move from Afro house into melodic techno without losing the floor.",
+      "date": "2026-10-28",
+      "readingTime": "9 min read",
+      "url": "https://tedbearofc.com/blog/how-to-build-a-dj-set"
+    },
+    {
+      "slug": "what-is-melodic-techno",
+      "title": "What Is Melodic Techno? A Guide to the Sound and Its Roots",
+      "excerpt": "Where melodic techno came from, what it sounds like, and how it differs from techno and house — from the perspective of a working DJ in the genre.",
+      "date": "2026-10-21",
+      "readingTime": "8 min read",
+      "url": "https://tedbearofc.com/blog/what-is-melodic-techno"
+    },
+    {
+      "slug": "what-is-afro-house-music",
+      "title": "What Is Afro House Music? A Guide to the Sound and Its Roots",
+      "excerpt": "Afro house blends deep house with African percussion and melody. What defines the sound, where it came from, and where to hear it in Bordeaux.",
+      "date": "2026-10-14",
+      "readingTime": "8 min read",
+      "url": "https://tedbearofc.com/blog/what-is-afro-house-music"
+    }
+  ],
+  "legalLinks": [
+    {
+      "label": "Legal notice",
+      "url": "https://tedbearofc.com/mentions-legales"
+    },
+    {
+      "label": "Privacy policy",
+      "url": "https://tedbearofc.com/confidentialite"
+    }
+  ],
+  "media": {
+    "logoFlat": "assets/logo/logo-flat.webp",
+    "logoTrail": "assets/logo/logo-flat-trail.webp",
+    "logoWhite": "assets/logo/logo-white.webp",
+    "videos": [
+      {
+        "id": "cherry",
+        "section": "live",
+        "src": "assets/video/live-loop.mp4",
+        "poster": "assets/video/live-poster.webp",
+        "alt": "Ted Bear playing a club night at La Cherry"
+      },
+      {
+        "id": "decks",
+        "section": "live",
+        "src": "assets/video/show-decks.mp4",
+        "poster": "assets/video/show-decks-poster.webp",
+        "alt": "Ted Bear at the decks during a club set"
+      },
+      {
+        "id": "hands",
+        "section": "music",
+        "src": "assets/video/show-hands.mp4",
+        "poster": "assets/video/show-hands-poster.webp",
+        "alt": "Ted Bear mixing, the crowd dancing behind him"
+      },
+      {
+        "id": "crowd",
+        "section": "support",
+        "src": "assets/video/show-crowd.mp4",
+        "poster": "assets/video/show-crowd-poster.webp",
+        "alt": "Ted Bear behind the decks, people dancing at his side"
+      },
+      {
+        "id": "booth",
+        "section": "about",
+        "src": "assets/video/show-booth.mp4",
+        "poster": "assets/video/show-booth-poster.webp",
+        "alt": "Ted Bear in the DJ booth under hanging lights"
+      }
+    ],
+    "photos": {
+      "hero": "assets/img/portrait-main",
+      "bio": "assets/img/portrait-hands",
+      "music": "assets/img/portrait-dark",
+      "live": "assets/img/show-sign",
+      "support": "assets/img/show-red",
+      "identity": "assets/img/portrait-hood",
+      "contact": "assets/img/portrait-standing",
+      "gallery": [
+        "assets/img/show-blue",
+        "assets/img/show-laser"
+      ]
+    },
+    "alts": {
+      "hero": "Ted Bear, portrait in low light, leather jacket",
+      "bio": "Ted Bear in the studio light, hands open",
+      "music": "Ted Bear, portrait half in shadow",
+      "live": "Ted Bear behind the decks under a red TED BEAR screen",
+      "support": "TED BEAR on the stage screen, red and orange beams over the crowd",
+      "identity": "Ted Bear in a hooded jacket, one hand at his head",
+      "contact": "Ted Bear standing, black sleeveless top",
+      "gallery": [
+        "TED BEAR on the screen in blue light, hands up in the crowd",
+        "Lasers over the crowd under the TED BEAR screen"
+      ]
+    }
+  }
+}
